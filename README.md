@@ -1,4 +1,4 @@
-# 🖥️ IT Support Portfolio
+# 🖥️ Infrastructure
 
 Hands-on labs built to simulate enterprise IT environments using a Windows 11 virtual machine, Windows Server, Active Directory, Microsoft 365, Microsoft Entra ID, Intune, and common help desk tools. Each lab includes configuration and troubleshooting notes, screenshots, and lessons learned.
 
