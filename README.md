@@ -9,5 +9,5 @@ Each lab includes configuration and troubleshooting notes, screenshots, and less
 | Category | Description |
 |:--|:--|
 | [Windows](Windows/README.md) | System configuration, access management, processes and services, Registry, scheduled tasks, PowerShell, logging, auditing, and hardening |
-| [Linux](Linux/README.md) | System configuration, access management, processes and services, scheduled tasks, Bash, SSH, logging, auditing, and hardening. |
+| [Linux](Linux/README.md) | System configuration, access management, processes and services, scheduled tasks, Bash, SSH, logging, auditing, and hardening |
 | [Active Directory](AD/README.md) | Domain infrastructure, DNS and DHCP, Group Policy, authentication, access management, auditing, and hardening |
