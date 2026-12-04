@@ -1,6 +1,6 @@
 # 🖥️ Infrastructure
 
-A collection of hands-on labs I've built to develop a better understanding of Windows, Linux, Active Directory, and how these systems are configured, managed, and hardened.
+A collection of hands-on labs I'm building to develop a better understanding of Windows, Linux, Active Directory, and how these systems are configured, managed, and hardened.
 
 Each lab includes configuration and troubleshooting notes, screenshots, and lessons learned.
 
