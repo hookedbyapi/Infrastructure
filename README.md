@@ -8,6 +8,6 @@ Each lab includes configuration and troubleshooting notes, screenshots, and less
 
 | Category | Description |
 |:--|:--|
-| [Windows](Windows/README.md) | Windows 11 VM, user accounts, snapshots, file permissions, Event Viewer, system tools |
-| [Linux](Linux/README.md) | User and license management, groups, admin roles, Exchange Online, shared mailboxes |
-| [Active Directory](Active-Directory/README.md) | Domain controller setup, users and groups, OUs, GPOs, password resets, PowerShell |
+| [Windows](Windows/README.md) | System configuration, access management, processes and services, Registry, scheduled tasks, PowerShell, logging, auditing, and hardening |
+| [Linux](Linux/README.md) | System configuration, access management, processes and services, scheduled tasks, Bash, SSH, logging, auditing, and hardening. |
+| [Active Directory](Active-Directory/README.md) | Domain infrastructure, DNS and DHCP, Group Policy, authentication, access management, auditing, and hardening |
